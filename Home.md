@@ -16,6 +16,7 @@ This command allows you to execute a basic random condition. The usage is the fo
 This is an advanced command that allows you to execute commands in chain with multiple executors at once.
 Here you go some samples:
 - /executeRandomlyJSON {probability:0.15,commandIfSuccess:[{executeAs:"@",command:"money give PLAYER 10"},{executeAs:"PLAYER",command:"say I WON THE LOTTERY!"}],commandIfUnsuccess:[{executeAs:"@",command:"money take PLAYER 1"}]}
+
 [Click here to see the structure of the JSON](https://github.com/AnonymousDr/LuckyCommands/blob/master/src/main/java/com/anderhurtado/java/spigot/luckycommands/data/ExecutableConditionalCommands.java)
 ## Arguments
 ### Executor
