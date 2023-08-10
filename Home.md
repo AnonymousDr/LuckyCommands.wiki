@@ -9,7 +9,9 @@ Required permission to execute /executeRandomlyJSON (default OP)
 ### /executeRandomly
 This command allows you to execute a basic random condition. The usage is the following:
 - /executeRandomly <[Executor](https://github.com/AnonymousDr/LuckyCommands/wiki/Home#executor)> <[Probability](https://github.com/AnonymousDr/LuckyCommands/wiki/Home#probability)> \<Command> [@ELSE \<Command if unlucky>]
-@ELSE is an optional parameter. Here you go some samples:
+@ELSE is an optional parameter.
+
+Here you go some samples:
 - /executeRandomly @ 0.15 money give PLAYER_NAME 100
 - /executeRandomly Anonymous_Dr 0.05 say PLAYER_NAME won the lottery! @ELSE say PLAYER_NAME won nothing!
 ### /executeRandomlyJSON
